@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "banana-predict": {
+      "type": "http",
+      "url": "https://api-fra.bananagun.io/mcp/predict"
+    },
+    "banana-pro": {
+      "type": "http",
+      "url": "https://api-fra.bananagun.io/mcp/pro"
+    }
+  }
+}

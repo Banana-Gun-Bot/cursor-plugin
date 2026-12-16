@@ -1,0 +1,12 @@
+{
+  "name": "bananagun",
+  "displayName": "Banana Gun",
+  "version": "1.0.0",
+  "description": "Trade prediction markets, on-chain tokens and tokenized stocks with Banana Gun. Includes two MCP servers: Banana Predict and Banana Pro.",
+  "author": { "name": "Banana Gun" },
+  "homepage": "https://docs.bananagun.io",
+  "repository": "https://github.com/Banana-Gun-Bot/cursor-plugin",
+  "license": "MIT",
+  "keywords": ["trading", "crypto", "prediction-markets", "dex", "tokenized-stocks", "mcp"],
+  "logo": "assets/logo.svg"
+}
